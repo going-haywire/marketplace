@@ -3,21 +3,25 @@
 
 [meta]
 channel = "stable"
-exclude_newer = "2026-11-15T18:48:47Z"
-generated = "2026-11-15T18:48:49Z"
-curation_tag = "2026.11.15"
+exclude_newer = "2026-12-03T15:55:20Z"
+generated = "2026-12-03T15:55:23Z"
+curation_tag = "2026.12.03"
 
 # The framework versions this set was solved against.
 [framework]
-"haywire-core" = "0.5.1"
-"haywire-studio" = "0.5.1"
+"haywire-core" = "0.6.9"
+"haywire-studio" = "0.6.9"
 "nicegui" = "3.18.0"
 
 # The solved set.
 [pins]
-"haybale-comfyui" = "0.0.3"
-"haybale-protokol" = "0.0.4"
-"haybale-protokol-osc" = "0.0.4"
-"haybale-spandrel" = "0.0.3"
-"haybale-stream" = "0.2.0"
-"haybale-visiongraph" = "0.0.44"
+"haybale-agents" = "0.0.4"
+"haybale-comfyui" = "0.0.4"
+"haybale-protokol" = "0.0.10"
+"haybale-protokol-gamepad" = "0.0.10"
+"haybale-protokol-midi" = "0.0.10"
+"haybale-protokol-osc" = "0.0.10"
+"haybale-spandrel" = "0.0.4"
+"haybale-speech" = "0.0.3"
+"haybale-stream" = "0.3.0"
+"haybale-visiongraph" = "0.0.47"

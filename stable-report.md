@@ -13,19 +13,23 @@ is one of four, and each says what to do about it.
 | `held` | a curator deliberately pinned the set below your version | read the reason; open an issue if you disagree |
 | `not-yet-considered` | you released after this run | nothing — the next run picks it up |
 
-Solved against `haywire-core==0.5.1`, `haywire-studio==0.5.1`, `nicegui==3.18.0`, with PyPI frozen at `2026-11-15T18:48:47Z`.
+Solved against `haywire-core==0.6.9`, `haywire-studio==0.6.9`, `nicegui==3.18.0`, with PyPI frozen at `2026-12-03T15:55:20Z`.
 Settled in 1 resolver iteration(s).
 
 ## The set
 
 | library | newest | in `stable` | state |
 | --- | --- | --- | --- |
-| `haybale-comfyui` | 0.0.3 | 0.0.3 | `current` |
-| `haybale-protokol` | 0.0.4 | 0.0.4 | `current` |
-| `haybale-protokol-osc` | 0.0.4 | 0.0.4 | `current` |
-| `haybale-spandrel` | 0.0.3 | 0.0.3 | `current` |
-| `haybale-stream` | 0.2.0 | 0.2.0 | `current` |
-| `haybale-visiongraph` | 0.0.44 | 0.0.44 | `current` |
+| `haybale-agents` | 0.0.4 | 0.0.4 | `current` |
+| `haybale-comfyui` | 0.0.4 | 0.0.4 | `current` |
+| `haybale-protokol` | 0.0.10 | 0.0.10 | `current` |
+| `haybale-protokol-gamepad` | 0.0.10 | 0.0.10 | `current` |
+| `haybale-protokol-midi` | 0.0.10 | 0.0.10 | `current` |
+| `haybale-protokol-osc` | 0.0.10 | 0.0.10 | `current` |
+| `haybale-spandrel` | 0.0.4 | 0.0.4 | `current` |
+| `haybale-speech` | 0.0.3 | 0.0.3 | `current` |
+| `haybale-stream` | 0.3.0 | 0.3.0 | `current` |
+| `haybale-visiongraph` | 0.0.47 | 0.0.47 | `current` |
 
 ---
 
