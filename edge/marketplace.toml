@@ -17,6 +17,23 @@
 # source.
 
 [[haybales]]
+name              = "haybale-agents"
+label             = "Agents"
+version           = "0.0.4"
+require           = "haywire-core>=0.6.9"
+description       = "Chat with AI agents that work in the studio, and LLM nodes for your graphs"
+source            = "pypi"
+install_spec      = "haybale-agents"
+tags              = ["agents", "ai", "llm", "chat", "acp", "experimental"]
+on_reload         = "none"
+linked_libraries  = ["haybale_core"]
+origin            = "https://github.com/going-haywire/haybale-agents"
+origin_provider   = "github"
+notes             = "NOTES.md"
+documentation_url = "https://github.com/going-haywire/haybale-agents/tree/master/barn/haybale-agents/haybale_agents/guide"
+issues_url        = "https://github.com/going-haywire/haybale-agents/issues"
+
+[[haybales]]
 name             = "haybale-comfyui"
 label            = "ComfyUI"
 version          = "0.0.4"
@@ -43,6 +60,36 @@ on_reload       = "none"
 origin          = "https://github.com/going-haywire/haybale-protokol"
 origin_provider = "github"
 notes           = "NOTES.md"
+
+[[haybales]]
+name             = "haybale-protokol-gamepad"
+label            = "Protokol Gamepad"
+version          = "0.0.10"
+require          = "haywire-core>=0.6.5"
+description      = "Gamepads for haybale-protokol: Device gates, Gamepad Event and Send Rumble nodes"
+source           = "pypi"
+install_spec     = "haybale-protokol-gamepad"
+tags             = ["gamepad", "game controller", "control", "protocol", "device"]
+on_reload        = "none"
+linked_libraries = ["haybale_protokol", "haybale_core"]
+origin           = "https://github.com/going-haywire/haybale-protokol"
+origin_provider  = "github"
+notes            = "NOTES.md"
+
+[[haybales]]
+name             = "haybale-protokol-midi"
+label            = "Protokol MIDI"
+version          = "0.0.10"
+require          = "haywire-core>=0.6.5"
+description      = "MIDI for haybale-protokol: Device gates, MIDI Event and Send MIDI nodes"
+source           = "pypi"
+install_spec     = "haybale-protokol-midi"
+tags             = ["midi", "control", "protocol", "device"]
+on_reload        = "none"
+linked_libraries = ["haybale_protokol", "haybale_core"]
+origin           = "https://github.com/going-haywire/haybale-protokol"
+origin_provider  = "github"
+notes            = "NOTES.md"
 
 [[haybales]]
 name             = "haybale-protokol-osc"
@@ -79,6 +126,21 @@ issues_url       = "https://github.com/going-haywire/haybale-spandrel/issues"
 [[haybales.authors]]
 name = "maybites"
 url  = "https://github.com/maybites"
+
+[[haybales]]
+name             = "haybale-speech"
+label            = "Speech"
+version          = "0.0.3"
+require          = "haywire-core>=0.6.1"
+description      = "Speech-to-text and text-to-speech, with faster-whisper and Kokoro"
+source           = "pypi"
+install_spec     = "haybale-speech"
+tags             = ["audio", "speech", "stt", "tts", "models"]
+on_reload        = "none"
+linked_libraries = ["haybale_audio", "haybale_core", "haybale_models"]
+origin           = "https://github.com/going-haywire/haybale-speech"
+origin_provider  = "github"
+examples_path    = "examples/"
 
 [[haybales]]
 name              = "haybale-stream"

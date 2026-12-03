@@ -17,13 +17,30 @@
 # source.
 
 [[haybales]]
+name              = "haybale-agents"
+label             = "Agents"
+version           = "0.0.4"
+require           = "haywire-core>=0.6.9"
+description       = "Chat with AI agents that work in the studio, and LLM nodes for your graphs"
+source            = "pypi"
+install_spec      = "haybale-agents==0.0.4"
+tags              = ["agents", "ai", "llm", "chat", "acp", "experimental"]
+on_reload         = "none"
+linked_libraries  = ["haybale_core"]
+origin            = "https://github.com/going-haywire/haybale-agents"
+origin_provider   = "github"
+notes             = "NOTES.md"
+documentation_url = "https://github.com/going-haywire/haybale-agents/tree/master/barn/haybale-agents/haybale_agents/guide"
+issues_url        = "https://github.com/going-haywire/haybale-agents/issues"
+
+[[haybales]]
 name             = "haybale-comfyui"
 label            = "ComfyUI"
-version          = "0.0.3"
-require          = "haywire-core>=0.5.0"
+version          = "0.0.4"
+require          = "haywire-core>=0.6.0"
 description      = "Run ComfyUI workflows on a ComfyUI server"
 source           = "pypi"
-install_spec     = "haybale-comfyui==0.0.3"
+install_spec     = "haybale-comfyui==0.0.4"
 tags             = ["image", "comfyui", "diffusion", "remote"]
 on_reload        = "none"
 linked_libraries = ["haybale_image"]
@@ -33,11 +50,11 @@ origin_provider  = "github"
 [[haybales]]
 name            = "haybale-protokol"
 label           = "Protokol"
-version         = "0.0.4"
-require         = "haywire-core>=0.5.1"
+version         = "0.0.10"
+require         = "haywire-core>=0.6.5"
 description     = "Control protocols for graphs: gates, shared lines and the base for OSC, MIDI and gamepad"
 source          = "pypi"
-install_spec    = "haybale-protokol==0.0.4"
+install_spec    = "haybale-protokol==0.0.10"
 tags            = ["osc", "midi", "gamepad", "control", "protocol"]
 on_reload       = "none"
 origin          = "https://github.com/going-haywire/haybale-protokol"
@@ -45,13 +62,43 @@ origin_provider = "github"
 notes           = "NOTES.md"
 
 [[haybales]]
+name             = "haybale-protokol-gamepad"
+label            = "Protokol Gamepad"
+version          = "0.0.10"
+require          = "haywire-core>=0.6.5"
+description      = "Gamepads for haybale-protokol: Device gates, Gamepad Event and Send Rumble nodes"
+source           = "pypi"
+install_spec     = "haybale-protokol-gamepad==0.0.10"
+tags             = ["gamepad", "game controller", "control", "protocol", "device"]
+on_reload        = "none"
+linked_libraries = ["haybale_protokol", "haybale_core"]
+origin           = "https://github.com/going-haywire/haybale-protokol"
+origin_provider  = "github"
+notes            = "NOTES.md"
+
+[[haybales]]
+name             = "haybale-protokol-midi"
+label            = "Protokol MIDI"
+version          = "0.0.10"
+require          = "haywire-core>=0.6.5"
+description      = "MIDI for haybale-protokol: Device gates, MIDI Event and Send MIDI nodes"
+source           = "pypi"
+install_spec     = "haybale-protokol-midi==0.0.10"
+tags             = ["midi", "control", "protocol", "device"]
+on_reload        = "none"
+linked_libraries = ["haybale_protokol", "haybale_core"]
+origin           = "https://github.com/going-haywire/haybale-protokol"
+origin_provider  = "github"
+notes            = "NOTES.md"
+
+[[haybales]]
 name             = "haybale-protokol-osc"
 label            = "Protokol OSC"
-version          = "0.0.4"
-require          = "haywire-core>=0.5.1"
-description      = "OSC for haybale-protokol: UDP and TCP gates, OSC Receive and Send nodes"
+version          = "0.0.10"
+require          = "haywire-core>=0.6.5"
+description      = "OSC for haybale-protokol: UDP and TCP gates, OSC Event and Send OSC nodes"
 source           = "pypi"
-install_spec     = "haybale-protokol-osc==0.0.4"
+install_spec     = "haybale-protokol-osc==0.0.10"
 tags             = ["osc", "control", "protocol", "network"]
 on_reload        = "none"
 linked_libraries = ["haybale_protokol", "haybale_core"]
@@ -62,11 +109,11 @@ notes            = "NOTES.md"
 [[haybales]]
 name             = "haybale-spandrel"
 label            = "Spandrel"
-version          = "0.0.3"
-require          = "haywire-core>=0.5.0"
+version          = "0.0.4"
+require          = "haywire-core>=0.6.0"
 description      = "Upscale and restore images with PyTorch models (spandrel)"
 source           = "pypi"
-install_spec     = "haybale-spandrel==0.0.3"
+install_spec     = "haybale-spandrel==0.0.4"
 tags             = ["image", "models", "upscale", "torch"]
 on_reload        = "none"
 linked_libraries = ["haybale_models", "haybale_image"]
@@ -81,13 +128,28 @@ name = "maybites"
 url  = "https://github.com/maybites"
 
 [[haybales]]
+name             = "haybale-speech"
+label            = "Speech"
+version          = "0.0.3"
+require          = "haywire-core>=0.6.1"
+description      = "Speech-to-text and text-to-speech, with faster-whisper and Kokoro"
+source           = "pypi"
+install_spec     = "haybale-speech==0.0.3"
+tags             = ["audio", "speech", "stt", "tts", "models"]
+on_reload        = "none"
+linked_libraries = ["haybale_audio", "haybale_core", "haybale_models"]
+origin           = "https://github.com/going-haywire/haybale-speech"
+origin_provider  = "github"
+examples_path    = "examples/"
+
+[[haybales]]
 name              = "haybale-stream"
 label             = "Stream"
-version           = "0.2.0"
-require           = "haywire-core>=0.5.0"
+version           = "0.3.0"
+require           = "haywire-core>=0.6.0"
 description       = "Share video frames between applications over Syphon, Spout, NDI and OMT, and audio over OMT"
 source            = "pypi"
-install_spec      = "haybale-stream==0.2.0"
+install_spec      = "haybale-stream==0.3.0"
 tags              = ["video", "audio", "streaming", "syphon", "spout", "ndi", "omt", "texture sharing"]
 on_reload         = "restart"
 linked_libraries  = ["haybale_image", "haybale_core", "haybale_audio"]
@@ -104,11 +166,11 @@ url  = "https://github.com/maybites"
 [[haybales]]
 name              = "haybale-visiongraph"
 label             = "Visiongraph"
-version           = "0.0.44"
-require           = "haywire-core>=0.5.0"
+version           = "0.0.47"
+require           = "haywire-core>=0.6.3"
 description       = "Visiongraph is a computer-vision pipeline library designed to simplify the prototyping of image-based algorithms"
 source            = "pypi"
-install_spec      = "haybale-visiongraph==0.0.44"
+install_spec      = "haybale-visiongraph==0.0.47"
 tags              = ["computer vision", "machine learning", "camera", "image capture"]
 on_reload         = "restart"
 linked_libraries  = ["haybale_core", "haybale_image", "haybale_models"]
