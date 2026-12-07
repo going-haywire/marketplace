@@ -19,7 +19,7 @@
 [[haybales]]
 name              = "haybale-agents"
 label             = "Agents"
-version           = "0.0.7"
+version           = "0.0.8"
 require           = "haywire-core>=0.6.10"
 description       = "Chat with AI agents that work in the studio, and LLM nodes for your graphs"
 source            = "pypi"
